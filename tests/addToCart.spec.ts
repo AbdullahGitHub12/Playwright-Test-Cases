@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test'
 import { login } from '../global/global.calls';
 test('Add to Cart Verifictaion', async ({ page }) => {
 
-   await login(page, 'standard_user', 'secret_sauce' );
+    await login(page, 'standard_user', 'secret_sauce' );
     await expect(page).toHaveURL('/inventory.html');
     const productsTitle = page.locator('.title');
     await expect(productsTitle).toHaveText('Products',{timeout: 30000});
